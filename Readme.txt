@@ -88,4 +88,8 @@ images/restaurant5.jpg - https://highergroundmelbourne.com.au/static/7672e0fe926
 images/restaurant6.jpg - https://cdn.concreteplayground.com/content/uploads/2022/03/Funghi-e-Tartufo-platter-supplied.jpg
 
 Restaurant information:
-Restaurant names, menu examples and prices are based on publicly available restaurant information and are used for educational purposes. Exact menu items and prices may vary.  
+Restaurant names, menu examples and prices are based on publicly available restaurant information and are used for educational purposes. Exact menu items and prices may vary. 
+
+GitHub link:
+
+https://github.com/SK26dotc/wd_assign2_105751031
