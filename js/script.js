@@ -230,6 +230,11 @@ if ($("reservationForm")) {
             }
         }
 
+        if (!isEmail($("billingEmail").value.trim())) {
+                showError("billingEmailError", "Enter a valid billing email.");
+                valid = false;
+        }
+
         if (!valid) {
             event.preventDefault();
         }

@@ -77,13 +77,6 @@ main {
   padding: 24px;
 }
 
-.intro-section {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 24px;
-  background: radial-gradient(circle at top left, #fff 0, #fff6f2 45%, #f2cfca 100%);
-}
 
 .card, form, .result-box {
   background: #fff6f2;
