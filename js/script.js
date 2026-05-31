@@ -78,7 +78,7 @@ if ($("recommendForm")) {
             <h3>${place.name}</h3>
             <p><strong>Cuisine:</strong> ${place.cuisine}</p>
             <p>This match was chosen from your diet, budget and dining purpose.</p>
-            <a class="button" href="reservationprac1.html?restaurant=${place.id}">Reserve this restaurant</a>
+            <a class="button" href="reservation.html?restaurant=${place.id}">Reserve this restaurant</a>
         `;
     });
 }
